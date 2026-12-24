@@ -71,3 +71,13 @@ dependencies {
 tasks.named("createMinecraftArtifacts") {
 	dependsOn(tasks.named("stonecutterGenerate"))
 }
+
+val ensureKspDir = tasks.register("ensureKspDir") {
+	val dir = layout.buildDirectory.dir("generated/ksp")
+	doLast { dir.get().asFile.mkdirs() }
+}
+
+tasks.named("processResources") {
+	dependsOn(ensureKspDir)
+	dependsOn(tasks.matching { it.name == "kspKotlin" })
+}
