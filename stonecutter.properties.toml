@@ -7,13 +7,13 @@ channel_tag = "-alpha.0"
 description = "Shows how long you have played on the current world."
 authors = ["atkevyn"]
 inception_year = "2026"
-license.name = "MIT"
-license.url = "https://opensource.org/licenses/MIT"
+license.name = "MIT+kmrthn"
+license.url = "https://github.com/kimrthn/hlhib?tab=MIT-1-ov-file"
 license.dist = "repo"
 environment = "client_only"
-sources_url = "https://github.com/"
-homepage_url = "https://github.com/"
-issues_url = "https://github.com/"
+sources_url = "https://github.com/kimrthn/hlhib"
+homepage_url = "https://github.com/kimrthn/hlhib"
+issues_url = "https://github.com/kimrthn/hlhib"
 dev_jvm_args = [
 	"-Dfile.encoding=UTF-8"
 ]
@@ -21,7 +21,7 @@ dev_jvm_args = [
 [[mod.pom.developers]]
 id = "atkevyn"
 name = "atkevyn"
-url = "https://github.com/"
+url = "https://github.com/kimrthn/hlhib"
 
 [fabric]
 deps.fabric-loader = "0.20.1"
